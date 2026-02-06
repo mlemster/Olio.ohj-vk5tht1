@@ -5,7 +5,8 @@ class Seuraaja {
     std::string nimi;
 
 public:
-    Seuraaja(const std::string& n);   // <-- tämä tarvitaan
+    Seuraaja(const std::string& n); 
     void vastaanota(const std::string& viesti);
     std::string getNimi() const;
 };
+
