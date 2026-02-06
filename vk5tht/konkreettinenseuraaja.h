@@ -9,6 +9,7 @@ public:
     KonkreettinenSeuraaja(const std::wstring& n);
     void paivita(const std::wstring& viesti) override;
 
-    // ← Lisätty getter
+
     std::wstring getNimi() const { return nimi; }
 };
+
